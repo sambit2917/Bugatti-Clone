@@ -1,0 +1,50 @@
+.misson{
+    height: 150vh;
+    width: 100%;
+    /* background-color: deepskyblue; */
+    background-color: rgb(8,9,11);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 10px;
+}
+
+.misson_head{
+    width: 95%;
+    height: 25%;
+    /* background-color: darkslategrey; */
+}
+
+.misson_head>h1{
+    font-size: 50px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    transform: scaleY(1.2);
+}
+
+.second_head{
+    height: 50%;
+    width: 100%;
+    /* background-color: dimgray; */
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.second_head>h2{
+    text-align: center;
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(255,255,255);
+    transform: scaleY(1.1);
+}
+
+.card{
+    height: 60%;
+    width: 95%;
+    /* background-color: steelblue; */
+    
+}

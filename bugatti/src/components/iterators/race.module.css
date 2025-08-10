@@ -1,0 +1,114 @@
+.main_race{
+    height: 180vh;
+    width: 100%;
+    /* background-color: darkcyan; */
+    background-color: rgb(8,9,11);
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.news_container{
+    height: 15%;
+    width: 94%;
+    /* background-color: darkseagreen; */
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.news_container>h1{
+    font-size: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transform: scaleY(1.2);
+    color: white;
+}
+
+.race_video{
+    width: 94%;
+    height: 55%;
+    /* background-color: deepskyblue; */
+    position: relative;
+}
+
+.race_video>video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.race_desc{
+    width: 60%;
+    height: 50%;
+    /* background-color: darkslateblue; */
+    position: absolute;
+    bottom: 100px;
+    left: 250px;
+}
+
+.top_box{
+    width: 100%;
+    height: 70%;
+    /* background-color: darksalmon; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.top_box1{
+    width: 100%;
+    height: 40%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top_box1>span{
+    font-size: 35px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: white;
+    transform: scaley(1.2);
+}
+
+.top_box2{
+    height: 30%;
+    width: 100%;
+    /* background-color: brown; */
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
+}
+
+.top_box2>span{
+    font-size: 18px;
+    /* text-transform: uppercase; */
+    font-weight: 400;
+    color: white;
+    transform: scaley(1);
+}
+
+.btn{
+    height: 23%;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 30px;
+    background: transparent;
+    border: 1px solid white;
+}
+
+.btn>span{
+    color: rgb(246,246,246);
+    font-size: 15px;
+    text-transform: uppercase;
+    
+}

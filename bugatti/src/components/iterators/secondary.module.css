@@ -1,0 +1,24 @@
+.main_section{
+    /* height: 130vh; */
+    width: 100%;
+    /* background-color: rgb(8,9,11); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    transform: scaleY(1.2);
+    font-size: 50px;
+    font-weight: 600;
+    /* color: white; */
+}
+
+.card{
+    width: 95%;
+    height: auto;
+    background-color: rgb(45, 45, 45);
+    margin-top: 30px;
+}
